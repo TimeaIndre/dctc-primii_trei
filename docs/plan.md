@@ -25,18 +25,18 @@ Pentru evitarea problemelor voi comunica permanent cu echipa.
 
 `<...>`
 
-## `<Nume Prenume>` (`utilizator`), responsabil raport
+## `Feher Dominique` (`dodi096`), responsabil raport
+
+- Până la T4 voi crea proiectul Overleaf din șablonul disciplinei (`raport-dctc.zip`), voi structura scheletul raportului și secțiunea de Introducere și voi inițializa bibliografia în `report/refs.bib`.
+- Pentru T4 voi exporta și voi încărca `report/raport.pdf` și sursele în `report/src/` printr-un pull request revizuit de echipă.
+- Pentru T5–T6 voi integra figurile din `report/figures/` în raport și voi contribui la redactarea conținutului de pe pagina proiectului în `docs/`.
+- Voi folosi Overleaf (LaTeX), BibTeX, VS Code și Git/GitHub prin ramuri și pull request-uri.
+- Un risc principal este depășirea limitei de colaboratori pe planul gratuit Overleaf sau desincronizarea față de `report/raport.pdf`, pe care îl voi reduce prin exporturi regulate și comunicare cu perechea de raport.
+- Alt risc este întârzierea referințelor bibliografice de la echipă, pe care îl voi preveni stabilind un termen intern înainte de s10.
+
+## `<Nume Prenume>` (`<utilizator>`), responsabil date și notebook
 
 `<...>`
-
-## `Feher Dominique` (`dodi096`), responsabil date și notebook
-
-- Până la T4 voi colecta și curăța setul de date Eurostat privind vârsta mediană în România și media UE (ultimii 25 de ani), documentând sursa și licența în `data/README.md`.
-- Pentru T5 voi implementa și verifica notebook-ul reproductibil `notebooks/analiza.ipynb` (rulare cap-coadă în Colab, grafice salvate în `report/figures/`).
-- Pentru T6 voi contribui cu vizualizările și explicațiile tehnice ale analizei pe pagina proiectului în `docs/`.
-- Voi folosi Python (pandas, matplotlib), Jupyter Notebook / Google Colab, VS Code și Git/GitHub prin ramuri și pull request-uri.
-- Un risc principal este prezența valorilor lipsă sau modificarea structurii datelor sursă, pe care îl voi reduce prin validări automate și păstrarea datelor curate în `data/`.
-- Alt risc este apariția conflictelor în `notebooks/analiza.ipynb`, pe care îl voi evita lucrând pe ramuri separate și coordonându-mă cu echipa.
 
 ## Calendarul echipei
 
