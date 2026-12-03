@@ -36,8 +36,9 @@ Pentru evitarea problemelor voi comunica permanent cu echipa.
 
 ## `Indre Timea` (`TimeaIndre`), responsabil date și notebook
 
--Pana la T4 o sa ma informez mai mult despre tema aleasa pentru a actualiza figurile din Overleaf.
--Un risc este posibilitatea unor informatii sa fie falsificate.
+-Pana la T4 o sa ma informez mai mult despre tema aleasa pentru a actualiza tabelele, formulele si informatiile cunoscute in raportul din Overleaf.
+-Un risc pe care il pot observa este posibilitatea unor informatii sa fie falsificate si aparitia conflictelor in GitHub.
+-Aplicatiile pe care o sa le folosesc sunt GitHub, VScode si Overleaf.
 
 ## Calendarul echipei
 
