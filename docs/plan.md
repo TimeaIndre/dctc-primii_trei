@@ -34,9 +34,11 @@ Pentru evitarea problemelor voi comunica permanent cu echipa.
 - Un risc principal este depășirea limitei de colaboratori pe planul gratuit Overleaf sau desincronizarea față de `report/raport.pdf`, pe care îl voi reduce prin exporturi regulate și comunicare cu perechea de raport.
 - Alt risc este întârzierea referințelor bibliografice de la echipă, pe care îl voi preveni stabilind un termen intern înainte de s10.
 
-## `<Nume Prenume>` (`<utilizator>`), responsabil date și notebook
+## `Indre Timea` (`TimeaIndre`), responsabil date și notebook
 
-`<...>`
+-Pana la T4 o sa ma informez mai mult despre tema aleasa pentru a actualiza tabelele, formulele si informatiile cunoscute in raportul din Overleaf.
+-Un risc pe care il pot observa este posibilitatea unor informatii sa fie falsificate si aparitia conflictelor in GitHub.
+-Aplicatiile pe care o sa le folosesc sunt GitHub, VScode si Overleaf.
 
 ## Calendarul echipei
 
