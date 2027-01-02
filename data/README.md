@@ -4,23 +4,24 @@ Completați această fișă înainte de a pune fișierul CSV în acest folder. F
 
 | Câmp | Valoare |
 | --- | --- |
-| Fișier | `<nume.csv>` |
-| Sursa (instituție, pagină) | `<de exemplu Eurostat, tabelul demo_pjan, https://...>` |
-| Data descărcării | `<zz.ll.aaaa>` |
-| Licența datelor | `<de exemplu CC BY 4.0, licență deschisă Eurostat>` |
-| Cum a fost obținut fișierul | `<export din interfața web / API / decupare din fișierul original cu ...>` |
-| Prelucrări făcute înainte de commit | `<niciuna / eliminarea coloanelor ... / filtrarea anilor ...>` |
+| Fișier | `demo_pjanind__custom_24627560_linear.csv` |
+| Sursa (instituție, pagină) | `Eurostat, tabelul demo_pjanind, https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind__custom_24627560/default/table?lang=en` |
+| Data descărcării | `06.12.2026` |
+| Licența datelor | `licență deschisă Eurostat` |
+| Cum a fost obținut fișierul | `<export din interfața web` |
+| Prelucrări făcute înainte de commit | `filtrarea anilor pentru a afisa din 2001 pana in 2025 si sa afiseze diferentele intre UE si Romania` |
 
 ## Coloane
 
 | Coloană | Tip | Semnificație | Unitate |
 | --- | --- | --- | --- |
-| `<an>` | întreg | anul de referință | |
-| `<valoare>` | real | `<ce măsoară>` | `<unitate>` |
+| `GEO` | `text` | `entitate geografica (tara sau regiune)` | |
+| `TIME_PERIOD` | `intreg` | `anul de referinta` | |
+| `OBS_VALUE` | `real` | `varsta mediana a populatiei la 1 ianuarie` | `ani` |
 
 ## Citare în raport
 
-Intrarea BibTeX corespunzătoare din `report/refs.bib`: `<cheia intrării>`.
+Intrarea BibTeX corespunzătoare din `report/refs.bib`: `eurostat_demo_pjanind_2025`.
 
 ## Date personale
 
